@@ -422,7 +422,7 @@ checksum = "82f6aeea286b8eb4dd3431a1be1b59d290ace00f5bfd8e2a159bc2a05e2c1667"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.9",
+ "syn 3.0.10",
 ]
 
 [[package]]
@@ -448,9 +448,9 @@ checksum = "c08606f8c3cbf4ce6ec8e28fb0014a2c086708fe954eaa885384a6165172e7e8"
 
 [[package]]
 name = "aws-lc-rs"
-version = "1.18.0"
+version = "1.19.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ce2b2dcc879c3bae0d371e77c99f2238400ef24ec001394befa67b6e543add9e"
+checksum = "048006790404103c488e6c5616b3e7e702a71292aadda08e8f7698a9e0d2eb53"
 dependencies = [
  "aws-lc-sys",
  "untrusted 0.7.1",
@@ -459,9 +459,9 @@ dependencies = [
 
 [[package]]
 name = "aws-lc-sys"
-version = "0.44.0"
+version = "0.47.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f09fae7be8bb3174e05c6afdb34199e6dc0c7c04ba9fa237b1967adfbde27483"
+checksum = "8bfbe32ac36b3c428696ce315464181bc4029d689fd58e3f2a4e58c252242f52"
 dependencies = [
  "cc",
  "cmake",
@@ -567,12 +567,6 @@ checksum = "b71798fca2c1fe1086445a7258a4bc81e6e49dcd24c8d0dd9a1e57395b603f51"
 dependencies = [
  "serde",
 ]
-
-[[package]]
-name = "bitflags"
-version = "1.3.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "bef38d45163c2f1dde094a7dfd33ccf595c92905c8f8f4fdc18d06fb1037718a"
 
 [[package]]
 name = "bitflags"
@@ -683,7 +677,7 @@ checksum = "46d07918caa9eeaaf06b7873925c53a61daac173539b4f7715090745e44e4e69"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.9",
+ "syn 3.0.10",
 ]
 
 [[package]]
@@ -703,7 +697,7 @@ checksum = "6a1f896587b6f2c069c73d2f0913e2d590c3990285cd2f0b6aa02b786b4c679c"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.9",
+ "syn 3.0.10",
 ]
 
 [[package]]
@@ -936,7 +930,7 @@ dependencies = [
  "heck",
  "proc-macro2",
  "quote",
- "syn 3.0.9",
+ "syn 3.0.10",
 ]
 
 [[package]]
@@ -1168,9 +1162,9 @@ dependencies = [
 
 [[package]]
 name = "crc32fast"
-version = "1.5.3"
+version = "1.5.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0ba106e844045ddc02c20768ac4b0b7cb45f2cc2ecbd833ac9f5dacb183c2055"
+checksum = "2b929dd2a135771f40afabd1073f85eed59c800b7c61901e5c254270497dad64"
 dependencies = [
  "cfg-if",
 ]
@@ -1322,38 +1316,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ffe7ed1d93f4553003e20b629abe9085e1e81b1429520f897f8f8860bc6dfc21"
 
 [[package]]
-name = "defmt"
-version = "1.1.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a6e524506490a1953d237cb87b1cfc1e46f88c18f10a22dfe0f507dc6bfc7f7f"
-dependencies = [
- "bitflags 1.3.2",
- "defmt-macros",
-]
-
-[[package]]
-name = "defmt-macros"
-version = "1.1.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f0a27770e9c8f719a79d8b638281f4d828f77d8fd61e0bd94451b9b85e576a0b"
-dependencies = [
- "defmt-parser",
- "proc-macro-error2",
- "proc-macro2",
- "quote",
- "syn 2.0.118",
-]
-
-[[package]]
-name = "defmt-parser"
-version = "1.0.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "10d60334b3b2e7c9d91ef8150abfb6fa4c1c39ebbcf4a81c2e346aad939fee3e"
-dependencies = [
- "thiserror",
-]
-
-[[package]]
 name = "der"
 version = "0.7.10"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1460,7 +1422,7 @@ version = "0.3.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "1e0e367e4e7da84520dedcac1901e4da967309406d1e51017ae1abfb97adbd38"
 dependencies = [
- "bitflags 2.13.2",
+ "bitflags",
  "block2",
  "libc",
  "objc2",
@@ -1699,9 +1661,9 @@ checksum = "1d674e81391d1e1ab681a28d99df07927c6d4aa5b027d7da16ba32d1d21ecd99"
 
 [[package]]
 name = "flate2"
-version = "1.1.10"
+version = "1.1.11"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6e634e2e0ebac1ee034020da1ca582e17ffe4e0f5e985823721e168928136dcb"
+checksum = "626d4928326b646e70f65ed36fc7cf9f206bdb68a0019ee7c6b4709da4e084c4"
 dependencies = [
  "crc32fast",
  "miniz_oxide 0.9.1",
@@ -1867,7 +1829,7 @@ checksum = "9fb9654ba8355388abeb8dcb4fc62f511300867002afc858860463bdd9fe0c44"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.9",
+ "syn 3.0.10",
 ]
 
 [[package]]
@@ -1961,7 +1923,7 @@ version = "0.9.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0bf760ebf69878d9fd8f110c89703d90ce35095324d1f1edcb595c63945ee757"
 dependencies = [
- "bitflags 2.13.2",
+ "bitflags",
  "ignore",
  "walkdir",
 ]
@@ -2009,14 +1971,15 @@ dependencies = [
 
 [[package]]
 name = "harfrust"
-version = "0.12.0"
+version = "0.15.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c03d949a14aa089bbb282f7dd76a498a7f684428e4257202efc119ec010376f9"
+checksum = "865dcc4105d51c323d8fedbb2d75b5e9c8ecddf5613f74c82f851d0afbc97114"
 dependencies = [
- "bitflags 2.13.2",
+ "bitflags",
  "bytemuck",
  "read-fonts",
  "smallvec",
+ "yoke",
 ]
 
 [[package]]
@@ -2501,11 +2464,10 @@ checksum = "92ecc6618181def0457392ccd0ee51198e065e016d1d527a7ac1b6dc7c1f09d2"
 
 [[package]]
 name = "jiff"
-version = "0.2.38"
+version = "0.2.43"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b2b005715dcbeb0089a3c0dab99f2ff1cc3b2525323552703d648585d342a383"
+checksum = "26699905cc795a23e3949585cc7ba3ee8ade090872a27e4316304a777297894a"
 dependencies = [
- "defmt",
  "jiff-core",
  "jiff-static",
  "jiff-tzdb-platform",
@@ -2518,18 +2480,18 @@ dependencies = [
 
 [[package]]
 name = "jiff-core"
-version = "0.1.0"
+version = "0.1.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7feca88439efe53da3754500c1851dedf3cb36c524dd5cf8225cc0794de95d09"
+checksum = "e599b80292e597019b8b3e392de3f4bea2959ddfb8c7dff60e035e9e311a2c1b"
 dependencies = [
- "defmt",
+ "log",
 ]
 
 [[package]]
 name = "jiff-static"
-version = "0.2.38"
+version = "0.2.43"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2cc9817253cf7c7ee4684451bd327e88d6f3658014e54a29198625590650695c"
+checksum = "4b4ff49b2887190c760b86207b55cdcaabbdecaf7a0660d68aa2ed6f652abf0a"
 dependencies = [
  "jiff-core",
  "proc-macro2",
@@ -2907,7 +2869,7 @@ version = "0.30.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "74523f3a35e05aba87a1d978330aef40f67b0304ac79c1c00b294c9830543db6"
 dependencies = [
- "bitflags 2.13.2",
+ "bitflags",
  "cfg-if",
  "cfg_aliases",
  "libc",
@@ -2919,7 +2881,7 @@ version = "0.31.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "cf20d2fde8ff38632c426f1165ed7436270b44f199fc55284c38276f9db47c3d"
 dependencies = [
- "bitflags 2.13.2",
+ "bitflags",
  "cfg-if",
  "cfg_aliases",
  "libc",
@@ -3385,7 +3347,7 @@ version = "0.18.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "60769b8b31b2a9f263dae2776c37b1b28ae246943cf719eb6946a1db05128a61"
 dependencies = [
- "bitflags 2.13.2",
+ "bitflags",
  "crc32fast",
  "fdeflate",
  "flate2",
@@ -3498,28 +3460,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "proc-macro-error-attr2"
-version = "2.0.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "96de42df36bb9bba5542fe9f1a054b8cc87e172759a1868aa05c1f3acc89dfc5"
-dependencies = [
- "proc-macro2",
- "quote",
-]
-
-[[package]]
-name = "proc-macro-error2"
-version = "2.0.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "11ec05c52be0a07b08061f7dd003e7d7092e0472bc731b4af7bb1ef876109802"
-dependencies = [
- "proc-macro-error-attr2",
- "proc-macro2",
- "quote",
- "syn 2.0.118",
-]
-
-[[package]]
 name = "proc-macro2"
 version = "1.0.107"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -3534,7 +3474,7 @@ version = "0.18.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "25485360a54d6861439d60facef26de713b1e126bf015ec8f98239467a2b82f7"
 dependencies = [
- "bitflags 2.13.2",
+ "bitflags",
  "procfs-core",
  "rustix",
 ]
@@ -3545,7 +3485,7 @@ version = "0.18.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e6401bf7b6af22f78b563665d15a22e9aef27775b79b149a66ca022468a4e405"
 dependencies = [
- "bitflags 2.13.2",
+ "bitflags",
  "hex",
 ]
 
@@ -3758,13 +3698,16 @@ dependencies = [
 
 [[package]]
 name = "read-fonts"
-version = "0.41.0"
+version = "0.46.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "046a7d674daf459825b32f5062056d6882db0d2f5a479fbd76ccfc870ac18709"
+checksum = "bdaa4fffe9ff3ca2c353fa9729792805b9b3e324695ff5a081f860612e81b330"
 dependencies = [
  "bytemuck",
+ "foldhash 0.2.0",
  "font-types",
  "once_cell",
+ "smallvec",
+ "yoke",
 ]
 
 [[package]]
@@ -3773,7 +3716,7 @@ version = "0.5.15"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "7e8af0dde094006011e6a740d4879319439489813bd0bcdc7d821beaeeff48ec"
 dependencies = [
- "bitflags 2.13.2",
+ "bitflags",
 ]
 
 [[package]]
@@ -3804,19 +3747,19 @@ checksum = "92ecd8964f8453721699a1ed72037b0db49ce2f5a5138486ee89bed6f67cdf3a"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.9",
+ "syn 3.0.10",
 ]
 
 [[package]]
 name = "reflink-copy"
-version = "0.1.30"
+version = "0.1.33"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d9dd7ab4af0363d5ccfd2838d782a28196cf32a5cc2e4fe3c5dc83f2be588b8b"
+checksum = "20d23b61573e4e96a48e3196327eedc4d50e30ba1ea1eae3f08187b44542e642"
 dependencies = [
  "cfg-if",
  "libc",
  "rustix",
- "windows",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
@@ -4055,9 +3998,9 @@ dependencies = [
 
 [[package]]
 name = "resvg"
-version = "0.49.0"
+version = "0.50.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1572844b6727a1bf842190e9947641a68ac44bed83f50afb4bd1407a2564bee8"
+checksum = "77bb4b284cf8a5c8ae721594af53387fb755d2196fddb32b2acfb4fa9251fa0c"
 dependencies = [
  "bytemuck",
  "log",
@@ -4128,7 +4071,7 @@ checksum = "1c25ef604ac7dd839d44d64648952ea23c97866f124ff671b0ed2cf3ad9bb06e"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.9",
+ "syn 3.0.10",
 ]
 
 [[package]]
@@ -4226,7 +4169,7 @@ version = "1.1.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e5e76742e5294153d4dde1207dbec5bdd81eef6fabdc0d2118babadabfd858aa"
 dependencies = [
- "bitflags 2.13.2",
+ "bitflags",
  "errno",
  "libc",
  "linux-raw-sys",
@@ -4272,9 +4215,9 @@ dependencies = [
 
 [[package]]
 name = "rustls-pki-types"
-version = "1.15.1"
+version = "1.16.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2f4925028c7eb5d1fcdaf196971378ed9d2c1c4efc7dc5d011256f76c99c0a96"
+checksum = "102f35f7de7b06d8c61f1cff6592f5253e0dea431c74867aad5dfd70f44663fb"
 dependencies = [
  "web-time",
  "zeroize",
@@ -4309,9 +4252,9 @@ checksum = "f87165f0995f63a9fbeea62b64d10b4d9d8e78ec6d7d51fb2125fda7bb36788f"
 
 [[package]]
 name = "rustls-webpki"
-version = "0.103.16"
+version = "0.103.17"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4443b1b6d39d7c663139942cc4558262562d2c84123bb6282ef177009ca8b281"
+checksum = "e3a0760a887c14823fca5a1c970b01d47c328c696c0c64829d1df50e8f853fd5"
 dependencies = [
  "aws-lc-rs",
  "ring",
@@ -4381,7 +4324,7 @@ dependencies = [
  "proc-macro2",
  "quote",
  "serde_derive_internals",
- "syn 3.0.9",
+ "syn 3.0.10",
 ]
 
 [[package]]
@@ -4461,7 +4404,7 @@ version = "3.7.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b7f4bc775c73d9a02cde8bf7b2ec4c9d12743edf609006c7facc23998404cd1d"
 dependencies = [
- "bitflags 2.13.2",
+ "bitflags",
  "core-foundation 0.10.1",
  "core-foundation-sys",
  "libc",
@@ -4528,7 +4471,7 @@ checksum = "e7a5d71263a5a7d47b41f6b3f06ba276f10cc18b0931f1799f710578e2309348"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.9",
+ "syn 3.0.10",
 ]
 
 [[package]]
@@ -4539,7 +4482,7 @@ checksum = "f852137cce035d6a4df67ccce505ff6b3e9fd3a10e3e52b24dc71e650bb1a9bd"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.9",
+ "syn 3.0.10",
 ]
 
 [[package]]
@@ -4736,12 +4679,15 @@ checksum = "b2aa850e253778c88a04c3d7323b043aeda9d3e30d5971937c1855769763678e"
 
 [[package]]
 name = "skrifa"
-version = "0.44.0"
+version = "0.49.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "819ab7d62b1d3e72d9d9dea5650bac30424f9111364bb94928dbf5ecad1baa68"
+checksum = "a7459fb60888ad9a5f367dd293fa2fb9df142cb451aa6bfd6cd66a7d6a9b739d"
 dependencies = [
  "bytemuck",
+ "once_cell",
  "read-fonts",
+ "smallvec",
+ "yoke",
 ]
 
 [[package]]
@@ -4761,9 +4707,9 @@ dependencies = [
 
 [[package]]
 name = "smallvec"
-version = "1.16.4"
+version = "1.16.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d0d5d4b1981b8bbbb7aed204cae5726d683d5d6ac7e74ec54122ea28f315e7c8"
+checksum = "149309498a5f7334b12ddae0cad8aba81ce785fe91755068867e017cf98fee46"
 
 [[package]]
 name = "smawk"
@@ -4860,9 +4806,9 @@ checksum = "94afda9cd163c04f6bee8b4bf2501c91548deae308373c436f36aeff3cf3c4a3"
 
 [[package]]
 name = "svgtypes"
-version = "0.16.1"
+version = "0.16.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "695b5790b3131dafa99b3bbfd25a216edb3d216dad9ca208d4657bfb8f2abc3d"
+checksum = "9f12b12995e3638c70618c1facb1ce65302f6a6f706b675f07c58a5d7391120e"
 dependencies = [
  "kurbo",
  "siphasher",
@@ -4881,9 +4827,9 @@ dependencies = [
 
 [[package]]
 name = "syn"
-version = "3.0.9"
+version = "3.0.10"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d78c8dee4c7bf0e14673097256fed6142ce9d3b85a408189d07482442145823b"
+checksum = "4ae9ccbea3a7b0b09443036490c8f34a8b1b760fd345e5c0dae0aac718faea79"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -4916,7 +4862,7 @@ version = "0.7.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "a13f3d0daba03132c0aa9767f98351b3488edc2c100cda2d2ec2b04f3d8d3c8b"
 dependencies = [
- "bitflags 2.13.2",
+ "bitflags",
  "core-foundation 0.9.4",
  "system-configuration-sys",
 ]
@@ -4961,9 +4907,9 @@ dependencies = [
 
 [[package]]
 name = "target-lexicon"
-version = "0.13.5"
+version = "0.13.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "adb6935a6f5c20170eeceb1a3835a49e12e19d792f6dd344ccc76a985ca5a6ca"
+checksum = "8c447be3a2abfa84b2d91680c56600bd6b2873866de27b36ec911be705e291da"
 
 [[package]]
 name = "temp-env"
@@ -5006,34 +4952,34 @@ checksum = "8f50febec83f5ee1df3015341d8bd429f2d1cc62bcba7ea2076759d315084683"
 
 [[package]]
 name = "test-case"
-version = "3.4.0"
+version = "3.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "124953e7f67cb0b2fcfb87e899e4ae5a64fb68e2e160767933cc67b646fb0042"
+checksum = "ae6e80608d2037173d7d59a09089d249e43352c182f6dde6b00d138bcb7cfdbe"
 dependencies = [
  "test-case-macros",
 ]
 
 [[package]]
 name = "test-case-core"
-version = "3.4.0"
+version = "3.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "bd097615b407247e102046ba34426bb594923ab3554cf0f3cdfed050f1a5a3e8"
+checksum = "29b8e1f65819001927b8cdcbb5560f2428212f2e5ab5684e3c6815a4d80e72db"
 dependencies = [
  "cfg-if",
  "proc-macro2",
  "quote",
- "syn 3.0.9",
+ "syn 3.0.10",
 ]
 
 [[package]]
 name = "test-case-macros"
-version = "3.4.0"
+version = "3.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f4ce35ece947bccac166e1ded639133827a953f69a48ba134d17f91108333082"
+checksum = "802d6165a14df1598b7290a8c546df402940d3cfbe82d15c0fd35de176771693"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.9",
+ "syn 3.0.10",
  "test-case-core",
 ]
 
@@ -5095,7 +5041,7 @@ checksum = "fe5197923287db20a58125f0bc85c062f7f2c892de97b18c356f9efb14b28524"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.9",
+ "syn 3.0.10",
 ]
 
 [[package]]
@@ -5296,9 +5242,9 @@ dependencies = [
 
 [[package]]
 name = "toml"
-version = "1.1.8+spec-1.1.0"
+version = "1.2.1+spec-1.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "20489e00e4d8741d6be680764cc12e270655e375a20d1011e844a9c3379e678d"
+checksum = "d5755c51863cdac711f1956baf8eb9588e060755f7d3c4c979e70ea1e1f32cd7"
 dependencies = [
  "foldhash 0.2.0",
  "indexmap",
@@ -5321,9 +5267,9 @@ dependencies = [
 
 [[package]]
 name = "toml_edit"
-version = "0.25.17+spec-1.1.0"
+version = "0.25.19+spec-1.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e3641d5bbb5349a79e1020a242d251efbc546ad8048d133958323ce9c40a9c9c"
+checksum = "dd43688c4858d7264ae1cf9a9f874a67c3feb74a883b1cd7bebd6a4ea8307218"
 dependencies = [
  "indexmap",
  "serde_core",
@@ -5345,9 +5291,9 @@ dependencies = [
 
 [[package]]
 name = "toml_writer"
-version = "1.1.3+spec-1.1.0"
+version = "1.2.0+spec-1.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "06bdbd8cfc056b8d2e2e85f29b56a3bdbecb527cef81eb39e3e7b98af4652770"
+checksum = "009dbb7700f11c55ef83aebbe4c0e9cf1f1ac0844bd8d6f00dc38f302026e13a"
 
 [[package]]
 name = "tower"
@@ -5371,7 +5317,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d4e6559d53cc268e5031cd8429d05415bc4cb4aefc4aa5d6cc35fbf5b924a1f8"
 dependencies = [
  "async-compression",
- "bitflags 2.13.2",
+ "bitflags",
  "bytes",
  "futures-core",
  "futures-util",
@@ -5627,9 +5573,9 @@ dependencies = [
 
 [[package]]
 name = "usvg"
-version = "0.49.0"
+version = "0.50.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d09b73ee83641d390ad7ffd9000f347b16eb128e437675b6ff277ea5c7fcf22c"
+checksum = "bdb896f04730b97805bbc3191fc57e4bf03face0f14577dd42e783c4d8c98802"
 dependencies = [
  "base64 0.23.1",
  "data-url",
@@ -5666,9 +5612,9 @@ checksum = "06abde3611657adf66d383f00b093d7faecc7fa57071cce2578660c9f1010821"
 
 [[package]]
 name = "uuid"
-version = "1.29.0"
+version = "1.29.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4a0e2d11620c50695fe12bbbfde96b3477fe606e7284c22d505c12ce51214514"
+checksum = "bed99139f7dac9b5cfe5f17be4d66dc7079a34dee1d74bcc77217119240e267c"
 dependencies = [
  "getrandom 0.4.3",
  "js-sys",
@@ -5678,7 +5624,7 @@ dependencies = [
 
 [[package]]
 name = "uv"
-version = "0.13.15"
+version = "0.13.16"
 dependencies = [
  "anstream",
  "anyhow",
@@ -5802,7 +5748,7 @@ dependencies = [
 
 [[package]]
 name = "uv-audit"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "astral-reqwest-middleware",
  "clap",
@@ -5833,7 +5779,7 @@ dependencies = [
 
 [[package]]
 name = "uv-audit-operations"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "indicatif",
@@ -5860,7 +5806,7 @@ dependencies = [
 
 [[package]]
 name = "uv-auth"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "astral-reqwest-middleware",
@@ -5900,7 +5846,7 @@ dependencies = [
 
 [[package]]
 name = "uv-bench"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "astral_async_zip",
@@ -5954,7 +5900,7 @@ dependencies = [
 
 [[package]]
 name = "uv-bin-install"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "astral-reqwest-middleware",
  "astral-reqwest-retry",
@@ -5983,7 +5929,7 @@ dependencies = [
 
 [[package]]
 name = "uv-build"
-version = "0.13.15"
+version = "0.13.16"
 dependencies = [
  "anstream",
  "anyhow",
@@ -5998,7 +5944,7 @@ dependencies = [
 
 [[package]]
 name = "uv-build-backend"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anstream",
  "astral-tokio-tar",
@@ -6050,7 +5996,7 @@ dependencies = [
 
 [[package]]
 name = "uv-build-commands"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "fs-err",
@@ -6096,7 +6042,7 @@ dependencies = [
 
 [[package]]
 name = "uv-build-frontend"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anstream",
  "fs-err",
@@ -6136,7 +6082,7 @@ dependencies = [
 
 [[package]]
 name = "uv-cache"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "clap",
  "fs-err",
@@ -6162,7 +6108,7 @@ dependencies = [
 
 [[package]]
 name = "uv-cache-info"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "fs-err",
@@ -6181,7 +6127,7 @@ dependencies = [
 
 [[package]]
 name = "uv-cache-key"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "hex",
  "memchr",
@@ -6192,7 +6138,7 @@ dependencies = [
 
 [[package]]
 name = "uv-cli"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "clap",
@@ -6227,7 +6173,7 @@ dependencies = [
 
 [[package]]
 name = "uv-client"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "astral-html",
@@ -6236,7 +6182,7 @@ dependencies = [
  "astral_async_http_range_reader",
  "astral_async_zip",
  "async-trait",
- "bitflags 2.13.2",
+ "bitflags",
  "bytecheck",
  "crc32fast",
  "fs-err",
@@ -6310,7 +6256,7 @@ dependencies = [
 
 [[package]]
 name = "uv-command-support"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anstream",
  "anyhow",
@@ -6334,7 +6280,7 @@ dependencies = [
 
 [[package]]
 name = "uv-configuration"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anstream",
  "anyhow",
@@ -6377,14 +6323,14 @@ dependencies = [
 
 [[package]]
 name = "uv-console"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "console",
 ]
 
 [[package]]
 name = "uv-dev"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anstream",
  "anyhow",
@@ -6443,7 +6389,7 @@ dependencies = [
 
 [[package]]
 name = "uv-dirs"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "assert_fs",
  "etcetera",
@@ -6456,7 +6402,7 @@ dependencies = [
 
 [[package]]
 name = "uv-dispatch"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "futures",
@@ -6492,7 +6438,7 @@ dependencies = [
 
 [[package]]
 name = "uv-distribution"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "astral-reqwest-middleware",
@@ -6552,7 +6498,7 @@ dependencies = [
 
 [[package]]
 name = "uv-distribution-filename"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "insta",
  "memchr",
@@ -6571,12 +6517,13 @@ dependencies = [
 
 [[package]]
 name = "uv-distribution-types"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "astral-version-ranges",
- "bitflags 2.13.2",
+ "bitflags",
  "fs-err",
  "http",
+ "indexmap",
  "indoc",
  "insta",
  "itertools 0.14.0",
@@ -6616,7 +6563,7 @@ dependencies = [
 
 [[package]]
 name = "uv-environment-operations"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "fs-err",
@@ -6669,7 +6616,7 @@ dependencies = [
 
 [[package]]
 name = "uv-errors"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anstream",
  "anyhow",
@@ -6684,7 +6631,7 @@ dependencies = [
 
 [[package]]
 name = "uv-extract"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "astral-tokio-tar",
@@ -6719,7 +6666,7 @@ dependencies = [
 
 [[package]]
 name = "uv-fastid"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "rand 0.10.3",
  "serde",
@@ -6729,14 +6676,14 @@ dependencies = [
 
 [[package]]
 name = "uv-flags"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
- "bitflags 2.13.2",
+ "bitflags",
 ]
 
 [[package]]
 name = "uv-fs"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "backon",
  "clap",
@@ -6770,7 +6717,7 @@ dependencies = [
 
 [[package]]
 name = "uv-git"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "astral-reqwest-middleware",
@@ -6797,7 +6744,7 @@ dependencies = [
 
 [[package]]
 name = "uv-git-types"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "percent-encoding",
  "serde",
@@ -6810,7 +6757,7 @@ dependencies = [
 
 [[package]]
 name = "uv-globfilter"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anstream",
  "fs-err",
@@ -6828,7 +6775,7 @@ dependencies = [
 
 [[package]]
 name = "uv-install-operations"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "fs-err",
@@ -6866,7 +6813,7 @@ dependencies = [
 
 [[package]]
 name = "uv-install-wheel"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "assert_fs",
@@ -6906,7 +6853,7 @@ dependencies = [
 
 [[package]]
 name = "uv-installer"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anstream",
  "anyhow",
@@ -6954,7 +6901,7 @@ dependencies = [
 
 [[package]]
 name = "uv-keyring"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "async-trait",
  "byteorder",
@@ -6970,7 +6917,7 @@ dependencies = [
 
 [[package]]
 name = "uv-lock"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "either",
  "fs-err",
@@ -7028,7 +6975,7 @@ dependencies = [
 
 [[package]]
 name = "uv-lock-operations"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "fs-err",
@@ -7074,7 +7021,7 @@ dependencies = [
 
 [[package]]
 name = "uv-logging"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anstream",
  "owo-colors",
@@ -7084,20 +7031,20 @@ dependencies = [
 
 [[package]]
 name = "uv-macros"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "proc-macro2",
  "quote",
  "serde",
  "serde_json",
- "syn 3.0.9",
+ "syn 3.0.10",
  "textwrap",
  "uv-version",
 ]
 
 [[package]]
 name = "uv-metadata"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "astral_async_zip",
  "fs-err",
@@ -7115,7 +7062,7 @@ dependencies = [
 
 [[package]]
 name = "uv-netrc"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "fs-err",
  "indoc",
@@ -7147,7 +7094,7 @@ dependencies = [
 
 [[package]]
 name = "uv-normalize"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "rkyv",
  "schemars",
@@ -7159,7 +7106,7 @@ dependencies = [
 
 [[package]]
 name = "uv-once-map"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "futures",
  "papaya",
@@ -7168,14 +7115,14 @@ dependencies = [
 
 [[package]]
 name = "uv-options-metadata"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "serde",
 ]
 
 [[package]]
 name = "uv-pep440"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "astral-version-ranges",
  "indoc",
@@ -7190,7 +7137,7 @@ dependencies = [
 
 [[package]]
 name = "uv-pep508"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "arcstr",
  "astral-version-ranges",
@@ -7221,7 +7168,7 @@ dependencies = [
 
 [[package]]
 name = "uv-performance-memory-allocator"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "mimalloc",
  "tikv-jemallocator",
@@ -7229,7 +7176,7 @@ dependencies = [
 
 [[package]]
 name = "uv-pip-commands"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "fs-err",
@@ -7285,7 +7232,7 @@ dependencies = [
 
 [[package]]
 name = "uv-platform"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "fs-err",
  "goblin",
@@ -7307,9 +7254,9 @@ dependencies = [
 
 [[package]]
 name = "uv-platform-tags"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
- "bitflags 2.13.2",
+ "bitflags",
  "insta",
  "memchr",
  "rkyv",
@@ -7323,7 +7270,7 @@ dependencies = [
 
 [[package]]
 name = "uv-preview"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "enumflags2",
  "itertools 0.14.0",
@@ -7337,7 +7284,7 @@ dependencies = [
 
 [[package]]
 name = "uv-project-commands"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anstream",
  "anyhow",
@@ -7412,7 +7359,7 @@ dependencies = [
 
 [[package]]
 name = "uv-project-edit"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "glob",
@@ -7433,7 +7380,7 @@ dependencies = [
 
 [[package]]
 name = "uv-publish"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "ambient-id",
  "anstream",
@@ -7479,7 +7426,7 @@ dependencies = [
 
 [[package]]
 name = "uv-publish-commands"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "console",
@@ -7506,7 +7453,7 @@ dependencies = [
 
 [[package]]
 name = "uv-pypi-types"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "astral-mail-headers",
@@ -7541,7 +7488,7 @@ dependencies = [
 
 [[package]]
 name = "uv-python-commands"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "dunce",
@@ -7582,7 +7529,7 @@ dependencies = [
 
 [[package]]
 name = "uv-python-discovery"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "assert_fs",
@@ -7632,7 +7579,7 @@ dependencies = [
 
 [[package]]
 name = "uv-python-interpreter"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "astral-ini",
@@ -7670,7 +7617,7 @@ dependencies = [
 
 [[package]]
 name = "uv-python-managed"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "astral-reqwest-middleware",
@@ -7720,7 +7667,7 @@ dependencies = [
 
 [[package]]
 name = "uv-python-types"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "assert_fs",
  "clap",
@@ -7740,7 +7687,7 @@ dependencies = [
 
 [[package]]
 name = "uv-redacted"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "indoc",
  "insta",
@@ -7755,7 +7702,7 @@ dependencies = [
 
 [[package]]
 name = "uv-requirements"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "astral-ini",
@@ -7791,7 +7738,7 @@ dependencies = [
 
 [[package]]
 name = "uv-requirements-txt"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "assert_fs",
@@ -7824,7 +7771,7 @@ dependencies = [
 
 [[package]]
 name = "uv-resolve-operations"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "fs-err",
@@ -7867,7 +7814,7 @@ dependencies = [
 
 [[package]]
 name = "uv-resolver"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "arcstr",
  "astral-pubgrub",
@@ -7924,7 +7871,7 @@ dependencies = [
 
 [[package]]
 name = "uv-resolver-types"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "indexmap",
  "petgraph",
@@ -7946,7 +7893,7 @@ dependencies = [
 
 [[package]]
 name = "uv-scripts"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "fs-err",
  "ignore",
@@ -7972,7 +7919,7 @@ dependencies = [
 
 [[package]]
 name = "uv-settings"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "clap",
  "fs-err",
@@ -8010,7 +7957,7 @@ dependencies = [
 
 [[package]]
 name = "uv-shell"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "fs-err",
@@ -8028,7 +7975,7 @@ dependencies = [
 
 [[package]]
 name = "uv-sigstore"
-version = "0.0.105"
+version = "0.0.106"
 dependencies = [
  "astral-reqwest-middleware",
  "aws-lc-rs",
@@ -8054,7 +8001,7 @@ dependencies = [
 
 [[package]]
 name = "uv-small-str"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "arcstr",
  "rkyv",
@@ -8064,7 +8011,7 @@ dependencies = [
 
 [[package]]
 name = "uv-state"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "tempfile",
  "uv-dirs",
@@ -8072,7 +8019,7 @@ dependencies = [
 
 [[package]]
 name = "uv-static"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "thiserror",
  "uv-macros",
@@ -8080,7 +8027,7 @@ dependencies = [
 
 [[package]]
 name = "uv-test"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "assert_cmd",
@@ -8131,7 +8078,7 @@ dependencies = [
 
 [[package]]
 name = "uv-threads"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "rayon",
  "uv-static",
@@ -8139,14 +8086,14 @@ dependencies = [
 
 [[package]]
 name = "uv-toml"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "serde",
 ]
 
 [[package]]
 name = "uv-tool"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "fs-err",
  "owo-colors",
@@ -8179,7 +8126,7 @@ dependencies = [
 
 [[package]]
 name = "uv-tool-commands"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "console",
@@ -8240,7 +8187,7 @@ dependencies = [
 
 [[package]]
 name = "uv-torch"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "clap",
  "either",
@@ -8260,7 +8207,7 @@ dependencies = [
 
 [[package]]
 name = "uv-trampoline-builder"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "assert_cmd",
@@ -8280,7 +8227,7 @@ dependencies = [
 
 [[package]]
 name = "uv-types"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "papaya",
@@ -8304,7 +8251,7 @@ dependencies = [
 
 [[package]]
 name = "uv-unix"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "nix 0.31.3",
  "thiserror",
@@ -8312,11 +8259,11 @@ dependencies = [
 
 [[package]]
 name = "uv-version"
-version = "0.13.15"
+version = "0.13.16"
 
 [[package]]
 name = "uv-virtualenv"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "console",
  "fs-err",
@@ -8339,7 +8286,7 @@ dependencies = [
 
 [[package]]
 name = "uv-warnings"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anstream",
  "anyhow",
@@ -8351,7 +8298,7 @@ dependencies = [
 
 [[package]]
 name = "uv-windows"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "arrayvec",
  "windows",
@@ -8359,7 +8306,7 @@ dependencies = [
 
 [[package]]
 name = "uv-workspace"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "assert_fs",
@@ -8399,7 +8346,7 @@ dependencies = [
 
 [[package]]
 name = "uv-workspace-commands"
-version = "0.0.107"
+version = "0.0.108"
 dependencies = [
  "anyhow",
  "owo-colors",
@@ -8937,7 +8884,7 @@ version = "0.36.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3f3fd376f71958b862e7afb20cfe5a22830e1963462f3a17f49d82a6c1d1f42d"
 dependencies = [
- "bitflags 2.13.2",
+ "bitflags",
  "windows-sys 0.52.0",
 ]
 
@@ -9185,9 +9132,9 @@ dependencies = [
 
 [[package]]
 name = "zlib-rs"
-version = "0.6.3"
+version = "0.6.9"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3be3d40e40a133f9c916ee3f9f4fa2d9d63435b5fbe1bfc6d9dae0aa0ada1513"
+checksum = "aa76918995d776d9dd34d371030be228d021137449771493d56e29f77e4148ac"
 
 [[package]]
 name = "zmij"
