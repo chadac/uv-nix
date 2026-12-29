@@ -2,7 +2,7 @@ Patch already-present but unpatched packages on every sync, not just new install
 
 The per-wheel hook from 02-uv-crate-nix-dispatch.patch only runs inside
 execute_plan, for the wheels installed in that run. Every "nothing to do"
-path skips it: the sync fast path (finish_noop), the empty-plan branch in
+path skips it: the sync fast path (finish_locally), the empty-plan branch in
 InstallationPlan::execute, `uv pip install` when requirements are already
 satisfied, ephemeral environments that are already fresh, and reused tool
 environments. So a package that was installed by a stock uv, by an older
@@ -14,22 +14,30 @@ single read_dir compared against <venv>/share/uv-nix/processed.json, so a
 fully patched environment pays almost nothing.
 
 diff --git a/crates/uv-environment-operations/src/lib.rs b/crates/uv-environment-operations/src/lib.rs
-index 7a899d5..2556270 100644
+index dd55e4f..e22e2e0 100644
 --- a/crates/uv-environment-operations/src/lib.rs
 +++ b/crates/uv-environment-operations/src/lib.rs
-@@ -1862,6 +1862,7 @@ pub async fn update_environment(
-                             .join(" | ")
-                     );
-                 }
+@@ -1790,6 +1790,7 @@ pub async fn sync_environment(
+ 
+     // A satisfied tool lock can be reused even when its package sources are unavailable.
+     if existing && plan.can_finish_locally(compile, dry_run) {
++        uv_install_operations::nix_reconcile(venv);
+         return Ok(plan.finish_locally(
+             resolution,
+             compile,
+@@ -2015,6 +2016,7 @@ pub async fn update_environment(
+                         printer,
+                     )?
+                 };
 +                uv_install_operations::nix_reconcile(&venv);
                  return Ok(EnvironmentUpdate {
                      environment: venv,
-                     changelog: Changelog::default(),
+                     changelog,
 diff --git a/crates/uv-environment-operations/src/sync.rs b/crates/uv-environment-operations/src/sync.rs
-index 93369b3..8489a99 100644
+index fb53eac..f13e4c7 100644
 --- a/crates/uv-environment-operations/src/sync.rs
 +++ b/crates/uv-environment-operations/src/sync.rs
-@@ -257,6 +257,10 @@ pub async fn sync_from_lock(
+@@ -262,6 +262,10 @@ pub async fn sync_from_lock(
          )
          .await?;
  
@@ -37,14 +45,14 @@ index 93369b3..8489a99 100644
 +            uv_install_operations::nix_reconcile(venv);
 +        }
 +
-         return Ok(installation_plan.finish_noop(
+         return Ok(installation_plan.finish_locally(
              &resolution,
-             modifications,
+             bytecode_compilation,
 diff --git a/crates/uv-install-operations/src/lib.rs b/crates/uv-install-operations/src/lib.rs
-index 1b026d8..7d8676d 100644
+index 11cae10..4ca0439 100644
 --- a/crates/uv-install-operations/src/lib.rs
 +++ b/crates/uv-install-operations/src/lib.rs
-@@ -205,6 +205,22 @@ impl Changelog {
+@@ -246,6 +246,22 @@ impl Changelog {
      }
  }
  
@@ -67,15 +75,17 @@ index 1b026d8..7d8676d 100644
  #[derive(Debug, Clone, Copy, PartialEq, Eq)]
  pub enum BytecodeCompilation {
      /// Compile all Python source files in the environment.
-@@ -436,6 +452,7 @@ impl InstallationPlan {
-             && extraneous.is_empty()
-             && compile.is_none()
-         {
-+            nix_reconcile(venv);
-             logger.on_check(resolution.len(), start, printer, dry_run)?;
-             return Ok(Changelog::default());
+@@ -455,6 +471,9 @@ impl InstallationPlan {
+         preview: Preview,
+     ) -> Result<Changelog, Error> {
+         if self.can_finish_locally(compile, dry_run) {
++            if !dry_run.enabled() {
++                nix_reconcile(venv);
++            }
+             return self.finish_locally(resolution, compile, logger.as_ref(), dry_run, printer);
          }
-@@ -512,6 +529,8 @@ impl InstallationPlan {
+         let start = self.start();
+@@ -537,6 +556,8 @@ impl InstallationPlan {
              uninstalls.extend(shared_uninstalls);
          }
  
@@ -85,38 +95,38 @@ index 1b026d8..7d8676d 100644
              match compile {
                  BytecodeCompilation::All => {
 diff --git a/crates/uv-pip-commands/src/install.rs b/crates/uv-pip-commands/src/install.rs
-index 5510e45..a0ef5f9 100644
+index 71dd770..cd0503d 100644
 --- a/crates/uv-pip-commands/src/install.rs
 +++ b/crates/uv-pip-commands/src/install.rs
-@@ -371,6 +371,9 @@ pub async fn pip_install(
+@@ -366,6 +366,9 @@ pub async fn pip_install(
                          debug!("Requirement satisfied: {requirement}");
                      }
                  }
 +                if !dry_run.enabled() {
 +                    uv_install_operations::nix_reconcile(&environment);
 +                }
-                 DefaultInstallLogger.on_check(requirements.len(), start, printer, dry_run)?;
  
-                 if strict && !dry_run.enabled() {
+                 let updates = satisfied.requested_marker_updates(
+                     site_packages,
 diff --git a/crates/uv-tool-commands/src/install.rs b/crates/uv-tool-commands/src/install.rs
-index 8547b66..f2763a1 100644
+index 522074d..1509e93 100644
 --- a/crates/uv-tool-commands/src/install.rs
 +++ b/crates/uv-tool-commands/src/install.rs
-@@ -651,6 +651,7 @@ pub async fn install(
-                     Ok(SatisfiesResult::Fresh { .. })
-                 );
-                 if already_installed {
+@@ -668,6 +668,7 @@ pub async fn install(
+                         extra_build_variables,
+                     }),
+                 ) {
 +                    uv_install_operations::nix_reconcile(environment.environment());
-                     // Then we're done! Though we might need to update the receipt.
-                     if *tool_receipt.options() != options {
-                         installed_tools.add_tool_receipt(
+                     let updates = satisfied.requested_marker_updates(
+                         &site_packages,
+                         Modifications::Exact,
 diff --git a/crates/uv-tool-commands/src/run.rs b/crates/uv-tool-commands/src/run.rs
-index c8e453a..bb63abc 100644
+index af7dee9..6c9e3a3 100644
 --- a/crates/uv-tool-commands/src/run.rs
 +++ b/crates/uv-tool-commands/src/run.rs
-@@ -1157,6 +1157,7 @@ async fn get_or_create_environment(
+@@ -1169,6 +1169,7 @@ async fn get_or_create_environment(
                          ),
-                         Ok(SatisfiesResult::Fresh { .. })
+                         Ok(SatisfiesResult::Fresh(_))
                      ) {
 +                        uv_install_operations::nix_reconcile(environment.environment());
                          debug!("Using existing tool `{}`", requirement.name);
